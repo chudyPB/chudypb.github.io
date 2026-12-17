@@ -161,7 +161,7 @@ Before: Vulnerability Researcher at Trend Micro Zero Day Initiative, Penetration
 
 ### CVE-2026-28333:	SolarWinds Web Help Desk JDBC Injection Remote Code Execution Vulnerability
 
-	CVSS:9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+	CVSS:8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
 
 
 ### CVE-2026-82077:	Papercut Directory Traversal Remote Code Execution Vulnerability
