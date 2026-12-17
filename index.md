@@ -17,6 +17,7 @@ Before: Vulnerability Researcher at Trend Micro Zero Day Initiative, Penetration
 ### BlackHat EU 2025 - SOAPwn: Pwning .NET Framework Applications Through HTTP Client Proxies And WSDL
 * [Slides](http://i.blackhat.com/BH-EU-25/eu-25-Bazydlo-SOAPwn.pdf)
 * [Whitepaper](http://i.blackhat.com/BH-EU-25/eu-25-Bazydlo-SOAPwn-wp.pdf)
+* [Video](https://www.youtube.com/watch?v=WbsHlAyGTQA)
 <br />
 
 ### REDACTED - More Than DoS (CVE-2025-3600)
@@ -108,6 +109,10 @@ Before: Vulnerability Researcher at Trend Micro Zero Day Initiative, Penetration
 
 [(watchTowr) Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253 Pre-Auth RCE)](https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/)
 
+[(watchTowr) You Won’t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)](https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/)
+
+[(watchTowr) Death By A Thousand PaperCuts (PaperCut Pre-Auth RCE Chain and Patch Bypasses WT-2026-0141-0144/CVE-2026-82077/CVE-2026-82078/CVE-2026-81578)](https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/)
+
 <br />
 
 ## Selected Achievements/Awards
@@ -116,7 +121,7 @@ Before: Vulnerability Researcher at Trend Micro Zero Day Initiative, Penetration
 
 * 3rd at Pwn2Own Miami 2022: [results](https://www.zerodayinitiative.com/blog/2022/4/14/pwn2own-miami-2022-results)
 
-* Microsoft Most Valuable Researcher 2023, 2024: [results-2023](https://msrc.microsoft.com/blog/2023/08/congratulations-to-the-msrc-2023-most-valuable-security-researchers/) [results-2024](https://msrc.microsoft.com/blog/2024/08/congratulations-to-the-msrc-2024-most-valuable-security-researchers/)
+* Microsoft Most Valuable Researcher 2023, 2024, 2026: [results-2023](https://msrc.microsoft.com/blog/2023/08/congratulations-to-the-msrc-2023-most-valuable-security-researchers/) [results-2024](https://msrc.microsoft.com/blog/2024/08/congratulations-to-the-msrc-2024-most-valuable-security-researchers/) [results-2026](https://www.microsoft.com/en-us/msrc/blog/2026/07/congratulations-to-the-msrc-2026-most-valuable-security-researchers1)
 
 * 2nd best web research of 2023 in PortSwigger "Top 10 Web Hacking Techniques of 2023" - Exploiting Hardened .NET Deserialization: [results](https://portswigger.net/research/top-10-web-hacking-techniques-of-2023)
 
@@ -152,7 +157,62 @@ Before: Vulnerability Researcher at Trend Micro Zero Day Initiative, Penetration
 
 <br />
 
-## Vulnerabilities (updated on 22 Jun, 2026)
+## Vulnerabilities (updated on 17 Dec, 2026)
+
+### CVE-2026-28333:	SolarWinds Web Help Desk JDBC Injection Remote Code Execution Vulnerability
+
+	CVSS:9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-82077:	Papercut Directory Traversal Remote Code Execution Vulnerability
+
+	CVSS:7.2 AV:N/AC:N/PR:H/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-54117:	Microsoft SQL Server Remote Code Execution Vulnerability
+
+	CVSS:9.8 AV:N/AC:N/PR:N/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-54118:	Microsoft SQL Server Remote Code Execution Vulnerability
+
+	CVSS:8.8 AV:N/AC:N/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-47297:	Microsoft SQL Server Remote Code Execution Vulnerability
+
+	CVSS:8.8 AV:N/AC:N/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-77474:	Microsoft SQL Server Remote Code Execution Vulnerability
+
+	CVSS:8.8 AV:N/AC:N/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-65674:	Microsoft SQL Server Remote Code Execution Vulnerability
+
+	CVSS:8.8 AV:N/AC:N/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-116930:	Microsoft SQL Server Remote Code Execution Vulnerability
+
+	CVSS:8.8 AV:N/AC:N/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-54108:	Microsoft SharePoint Improper Input Validation NTLM Relay Vulnerability
+
+	CVSS:8.0 AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-16137:	Progress ShareFile Directory Traversal Remote Code Execution Vulnerability
+
+	CVSS:7.2 AV:N/AC:N/PR:H/UI:N/S:U/C:H/I:H/A:H
+
+
+### CVE-2026-2701:	Progress ShareFile Directory Traversal Remote Code Execution Vulnerability
+
+	CVSS:7.2 AV:N/AC:N/PR:H/UI:N/S:U/C:H/I:H/A:H
+
 
 ### CVE-2026-3660:	IBM Jazz Server Authentication Bypass Vulnerability
 
@@ -257,6 +317,11 @@ Before: Vulnerability Researcher at Trend Micro Zero Day Initiative, Penetration
 ### CVE-2025-34392:	Barracuda Service Center RMM WSDL Import Remote Code Execution Vulnerability
 
 	CVSS:10.0 AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H
+
+
+### CVE-2025-53607:	Geoserver XML External Entity Processing Information Disclosure Vulnerability
+
+	CVSS:8.2 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N
 
 
 ### CVE-2025-13659:	Ivanti Endpoint Manager WSDL Import Remote Code Execution Vulnerability
